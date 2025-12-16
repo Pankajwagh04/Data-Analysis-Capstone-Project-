@@ -37,5 +37,5 @@ Highlighted low-performing items for inventory optimization
 Analyzed customer ratings to improve product quality
 Enabled data-driven decisions for sales and inventory planning
 
-🚀 Conclusion
+🚀 Conclusion 
 This project demonstrates practical expertise in data analysis, SQL querying, and dashboard development. It showcases the ability to convert raw data into meaningful insights that support real-world business decisions.
